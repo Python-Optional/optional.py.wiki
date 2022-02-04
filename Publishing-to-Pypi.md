@@ -2,7 +2,7 @@ So that this process is not forgotten.
 
 We have been using [Twine](https://pypi.org/project/twine/) to publish to PyPI.  
 
-**Make Sure you push a new version number in poetry.lock/pyproject.toml before publishing (or it will fail)**
+**Make Sure you push a new version number in pyproject.toml before publishing (or it will fail)**
 ```
 $ rm -rf dist/ build/
 $ poetry build
